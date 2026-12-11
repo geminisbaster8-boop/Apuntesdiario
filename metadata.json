@@ -1,0 +1,6 @@
+{
+  "name": "StoryCraft",
+  "description": "Libreta skeuomórfica inmersiva para escritura creativa, notas tipo scrapbook, corrección con IA y adaptación automática a guion cinematográfico Fountain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

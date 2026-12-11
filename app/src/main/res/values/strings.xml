@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">StoryCraft</string>
+    <string name="cover_subtitle">CUADERNO DE HISTORIAS Y GUIONES</string>
+    <string name="cover_tap_to_open">Toca para abrir el broche</string>
+    <string name="cover_handmade_badge">Edición Artesanal</string>
+
+    <string name="index_title">Índice de Apuntes</string>
+    <string name="index_new_project">Crear Nuevo Proyecto</string>
+    <string name="index_new_project_sub">Abre una hoja limpia para tu historia</string>
+    <string name="index_my_stories">Mis Historias y Borradores</string>
+    <string name="index_quick_notes">Bloc de Notas e Ideas Rápidas</string>
+    <string name="index_quick_notes_sub">Personajes, diálogos sueltos y conceptos</string>
+    <string name="index_empty_stories">Aún no tienes historias guardadas. Toca el post-it superior para comenzar tu primer borrador.</string>
+
+    <string name="paper_blank">Hoja Blanca</string>
+    <string name="paper_ruled">Hoja a Rayas</string>
+    <string name="tone_cream">Crema Marfil</string>
+    <string name="tone_mint">Verde Menta</string>
+    <string name="tone_sepia">Sepia Grafito</string>
+    <string name="tone_night">Noche OLED</string>
+
+    <string name="action_spell_style">Corregir Ortografía y Estilo</string>
+    <string name="action_to_screenplay">Convertir a Guion</string>
+    <string name="action_export">Exportar Proyecto</string>
+    <string name="action_add_scrapbook">Añadir Imagen Scrapbook</string>
+    <string name="action_guide_sheet">Hoja de Guía</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_paragraph_font">Fuente</string>
+    <string name="action_web_search">Buscar</string>
+    <string name="action_highlight">Resaltar</string>
+
+    <string name="firebase_ai_notice_title">Modo de Vista Previa IA</string>
+    <string name="firebase_ai_notice_body">Las funciones generativas con Gemini requieren habilitar Firebase AI Logic. Mientras tanto se muestran sugerencias de ejemplo y corrección ortográfica gratuita con LanguageTool.</string>
+
+    <string name="screenplay_title">Guion Cinematográfico (Fountain)</string>
+    <string name="back_to_prose">Volver a Prosa</string>
+    <string name="autosave_saved">Guardado automático</string>
+</resources>
