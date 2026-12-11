@@ -34,12 +34,14 @@ jobs:
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
+ with:
+ gradle-version: 9.3.1
 
       - name: Make gradlew executable
-        run: chmod +x gradlew
+        run: true
 
       - name: Build Debug APK
-        run: ./gradlew :app:assembleDebug
+        run: gradle :app:assembleDebug
 
       - name: Upload StoryCraft Debug APK
         uses: actions/upload-artifact@v4
