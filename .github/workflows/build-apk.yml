@@ -19,7 +19,7 @@ jobs:
           java-version: '21'
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        run: yes | $(find $ANDROID_HOME -name sdkmanager | head -n 1) --licenses || true
 
       - name: Prepare debug keystore
         run: |
